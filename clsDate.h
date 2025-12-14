@@ -3,7 +3,7 @@
 
 #include<iostream>
 #include<string>
-#include "D:\Programmes Of Courses\Programming Advices\Course 10\Files Of Codes\Lesson 39 - String Library Project (Solution)\clsString.h"
+#include "clsString.h"
 
 using namespace std;
 
